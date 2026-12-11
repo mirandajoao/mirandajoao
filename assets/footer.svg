@@ -1,0 +1,22 @@
+<svg width="854" height="100" viewBox="0 0 854 160" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="back" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a6b4c"/>
+      <stop offset="100%" stop-color="#3a8360"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f3324"/>
+      <stop offset="100%" stop-color="#1c4d37"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0,160) scale(1,-1)">
+  <path fill="url(#back)" d="M0 0L 0 95Q 213.5 140 427 110T 854 120L 854 0 Z">
+    <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-10s"
+      values="M0 0L 0 95Q 213.5 140 427 110T 854 120L 854 0 Z;M0 0L 0 110Q 213.5 80 427 80T 854 100L 854 0 Z;M0 0L 0 105Q 213.5 85 427 110T 854 125L 854 0 Z;M0 0L 0 95Q 213.5 140 427 110T 854 120L 854 0 Z"/>
+  </path>
+  <path fill="url(#front)" d="M0 0L 0 80Q 213.5 120 427 90T 854 115L 854 0 Z">
+    <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="0s"
+      values="M0 0L 0 80Q 213.5 120 427 90T 854 115L 854 0 Z;M0 0L 0 105Q 213.5 120 427 100T 854 90L 854 0 Z;M0 0L 0 125Q 213.5 95 427 125T 854 90L 854 0 Z;M0 0L 0 80Q 213.5 120 427 90T 854 115L 854 0 Z"/>
+  </path>
+  </g>
+</svg>
