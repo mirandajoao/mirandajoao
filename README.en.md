@@ -4,10 +4,10 @@
 
 I work with the **ServiceNow** platform and **AI governance**. Outside work, I enjoy building web applications and AI agents.
 
-- 🏦 IT Analyst at **Banco da Amazônia**
-- ⚙️ ServiceNow: **ITSM · ITOM · ITAM · AI Control Tower**
+- 🏦 IT Project Analyst at **Banco da Amazônia**
+- ⚙️ ServiceNow: **ITSM · ITOM · AI Control Tower**
 - 🤖 Interests: **AI governance**, LLM agents, data and process automation
-- 🎓 Associate degree in Systems Analysis and Development · pursuing a **B.Sc. in Computer Science at IFPA**
+- 🎓 Associate degree in Systems Analysis and Development
 - 📍 Belém, Pará, Brazil
 
 ---
