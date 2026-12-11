@@ -18,9 +18,6 @@ Trabalho com a plataforma **ServiceNow** e com **governança de IA**. Fora do tr
 |---|---|---|
 | [**agente-rag-documentos**](https://github.com/mirandajoao/agente-rag-documentos) | Agente de IA que responde perguntas com base nos documentos enviados, citando a fonte de cada resposta | Python · LangChain/LangGraph · ChromaDB · OpenAI/Gemini |
 | [**PayFlow-API**](https://github.com/mirandajoao/PayFlow-API) | API REST de faturamento e cobranças Pix/Boleto, com deploy contínuo | Python · FastAPI · SQLAlchemy · Docker · Render |
-| [**FAROL**](https://github.com/mirandajoao/conselho-ala) | Sistema web para líderes voluntários acompanharem membros e responsabilidades | Next.js · TypeScript · Prisma · PostgreSQL · Vercel |
-| [**Bloomé Marketplace**](https://github.com/mirandajoao/bloome-marketplace) | Loja virtual de beleza com catálogo, carrinho, checkout via WhatsApp e painel admin | React · Vite · JavaScript |
-| [**TSP 27 Capitais**](https://github.com/mirandajoao/tsp-27-capitais-ag) | Algoritmo genético para o problema do caixeiro-viajante nas 27 capitais brasileiras | Python · Jupyter |
 
 ---
 
