@@ -7,7 +7,7 @@ Trabalho com a plataforma **ServiceNow** e com **governança de IA**. Fora do tr
 - 🏦 Analista de TI no **Banco da Amazônia**
 - ⚙️ ServiceNow: **ITSM · ITOM · ITAM · AI Control Tower**
 - 🤖 Interesses: **governança de IA**, agentes com LLM, dados e automação de processos
-- 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas · cursando **Ciência da Computação no IFPA**
+- 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas
 - 📍 Belém – PA, Brasil
 
 ---
