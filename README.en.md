@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:6b0000,100:8b0a0a&height=200&section=header&text=João%20Vitor%20Miranda&fontSize=40&fontColor=ffffff&fontAlignY=28&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a5c3f,100:107c56&height=160&section=header&text=João%20Vitor%20Miranda&fontSize=40&fontColor=ffffff&fontAlignY=32&animation=fadeIn" />
 
 <p align="center"><a href="./README.md">Português</a> · <b>English</b></p>
 
@@ -49,4 +49,4 @@ I work with the **ServiceNow** platform and **AI governance**. Outside work, I e
 [![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:vitor.miranda10@hotmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/miranda_jao/)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:6b0000,100:8b0a0a&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a5c3f,100:107c56&height=100&section=footer" />
