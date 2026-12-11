@@ -1,12 +1,10 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a3d62,100:1e88e5&height=160&section=header&text=João%20Vitor%20Miranda&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a3d62,100:1e88e5&height=160&section=header&text=João%20Vitor%20Miranda&fontSize=40&fontColor=ffffff&fontAlignY=32&animation=fadeIn" />
 
 <p align="center"><a href="./README.md">Português</a> · <b>English</b></p>
 
-### Hi there! 👋 I'm João, an IT Analyst at Banco da Amazônia
+I work with the **ServiceNow** platform and **AI governance**. Outside work, I enjoy building web applications and AI agents.
 
-I work at the **Digital Transformation and Technology Innovation Office (CODIT)** of Banco da Amazônia, a Brazilian federal development bank, where I work with the **ServiceNow** platform and help build the bank's **AI governance** framework. Outside work, I enjoy building web applications and AI agents.
-
-- 🏦 IT Analyst at **Banco da Amazônia (BASA)**
+- 🏦 IT Analyst at **Banco da Amazônia**
 - ⚙️ ServiceNow: **ITSM · ITOM · ITAM · AI Control Tower**
 - 🤖 Interests: **AI governance**, LLM agents, data and process automation
 - 🎓 Associate degree in Systems Analysis and Development · pursuing a **B.Sc. in Computer Science at IFPA**
