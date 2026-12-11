@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:002414,100:003b26&height=160&section=header&text=João%20Vitor%20Miranda&fontSize=40&fontColor=ffffff&fontAlignY=32&animation=fadeIn" />
+<img width="100%" src="./assets/header.svg" alt="João Vitor Miranda" />
 
 <p align="center"><b>Português</b> · <a href="./README.en.md">English</a></p>
 
@@ -49,4 +49,4 @@ Trabalho com a plataforma **ServiceNow** e com **governança de IA**. Fora do tr
 [![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:vitor.miranda10@hotmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/miranda_jao/)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:002414,100:003b26&height=100&section=footer" />
+<img width="100%" src="./assets/footer.svg" alt="" />
