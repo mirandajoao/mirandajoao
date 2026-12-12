@@ -23,16 +23,10 @@ I work with the **ServiceNow** platform and **AI governance**. Outside work, I e
 
 ### 🛠️ Tech stack and tools
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,fastapi,ts,nextjs,react,postgres,docker,git&perline=8" alt="Python, FastAPI, TypeScript, Next.js, React, PostgreSQL, Docker, Git" /></a>
+
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=for-the-badge&logo=servicenow&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
@@ -40,6 +34,16 @@ I work with the **ServiceNow** platform and **AI governance**. Outside work, I e
 
 - ServiceNow — *Welcome to ServiceNow* (Micro-Certification)
 - ServiceNow — *AI Control Tower (AICT) Implementation Bootcamp*
+
+---
+
+### 🐍 My contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirandajoao/mirandajoao/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mirandajoao/mirandajoao/output/github-snake.svg" />
+  <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/mirandajoao/mirandajoao/output/github-snake.svg" />
+</picture>
 
 ---
 
