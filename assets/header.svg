@@ -14,11 +14,11 @@
     </linearGradient>
   </defs>
   <path fill="url(#back)" d="M0 0L 0 111Q 213.5 156 427 126T 854 136L 854 0 Z">
-    <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-10s"
+    <animate attributeName="d" dur="10s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-5s"
       values="M0 0L 0 111Q 213.5 156 427 126T 854 136L 854 0 Z;M0 0L 0 126Q 213.5 96 427 96T 854 116L 854 0 Z;M0 0L 0 121Q 213.5 101 427 126T 854 141L 854 0 Z;M0 0L 0 111Q 213.5 156 427 126T 854 136L 854 0 Z"/>
   </path>
   <path fill="url(#front)" d="M0 0L 0 80Q 213.5 120 427 90T 854 115L 854 0 Z">
-    <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="0s"
+    <animate attributeName="d" dur="10s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="0s"
       values="M0 0L 0 80Q 213.5 120 427 90T 854 115L 854 0 Z;M0 0L 0 105Q 213.5 120 427 100T 854 90L 854 0 Z;M0 0L 0 125Q 213.5 95 427 125T 854 90L 854 0 Z;M0 0L 0 80Q 213.5 120 427 90T 854 115L 854 0 Z"/>
   </path>
   <text class="text" text-anchor="middle" dominant-baseline="middle" x="50%" y="32%">João Vitor Miranda</text>
