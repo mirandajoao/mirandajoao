@@ -13,9 +13,9 @@
       <stop offset="100%" stop-color="#1c4d37"/>
     </linearGradient>
   </defs>
-  <path fill="url(#back)" d="M0 0L 0 95Q 213.5 140 427 110T 854 120L 854 0 Z">
+  <path fill="url(#back)" d="M0 0L 0 111Q 213.5 156 427 126T 854 136L 854 0 Z">
     <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-10s"
-      values="M0 0L 0 95Q 213.5 140 427 110T 854 120L 854 0 Z;M0 0L 0 110Q 213.5 80 427 80T 854 100L 854 0 Z;M0 0L 0 105Q 213.5 85 427 110T 854 125L 854 0 Z;M0 0L 0 95Q 213.5 140 427 110T 854 120L 854 0 Z"/>
+      values="M0 0L 0 111Q 213.5 156 427 126T 854 136L 854 0 Z;M0 0L 0 126Q 213.5 96 427 96T 854 116L 854 0 Z;M0 0L 0 121Q 213.5 101 427 126T 854 141L 854 0 Z;M0 0L 0 111Q 213.5 156 427 126T 854 136L 854 0 Z"/>
   </path>
   <path fill="url(#front)" d="M0 0L 0 80Q 213.5 120 427 90T 854 115L 854 0 Z">
     <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="0s"
